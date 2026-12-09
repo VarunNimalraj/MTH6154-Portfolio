@@ -445,3 +445,7 @@ $$
 
 [Download my Week 3 Excel spreadsheet](../spreadsheets/03-Immunisation.xlsx)
 
+
+This is a spreadsheet that calculates and compares present value (PV), duration and convexity of both the asset and liability side of an investment. Users can modify the interest rate and cash flows in cells C4-C7 and see how PV, duration and convexity will be affected by such modifications. The spreadsheet also allows users to test which of the three immunisation conditions (zero-order, first-order and Redington) are satisfied. These tests assist users in determining how they can match assets and liabilities to better shield their portfolios from changes in the interest rate.
+
+
