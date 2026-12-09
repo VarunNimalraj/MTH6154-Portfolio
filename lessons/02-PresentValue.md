@@ -271,3 +271,7 @@ The above examples illustrate how the timing of receiving payments affects their
 ## Spreadsheet
 
 [Download my Week 2 Excel spreadsheet](../spreadsheets/02-PresentValue.xlsx)
+
+
+This financial model determines the current worth (present value) of all projected future cash inflows from investments and determines the net present value (NPV) of a specific project or investment. All values that are inputted by the user (initial investment, discount rate, etc.) are placed into cells C4 through C7. Once those inputs have been made, this financial model will automatically calculate the present value of each future payment using the appropriate discount factor for that period, then it will sum up these discounted future payment amounts and subtract the initial investment to provide the NPV of the investment.
+
