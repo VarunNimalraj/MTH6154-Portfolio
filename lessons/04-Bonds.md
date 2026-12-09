@@ -244,3 +244,6 @@ This is the agreed upon annual effective interest rate which has been agreed on 
 [Download my Week 4 Excel spreadsheet](../spreadsheets/04-Bonds.xlsx)
 
 
+The spreadsheet uses the formula for discounting individual cash flows to determine the correct price of this three-year coupon-bearing bond with an annual coupon and the user has input fields (cells C4-C6) for face value, coupon rate and market yield. Each coupon amount paid annually and the final redemption payment are discounted back to today using the appropriate discount factor based on the market yield. In addition, it will also display whether the bond is priced at a premium, a discount or "at par" and demonstrate how market yields affect bond prices.
+
+
