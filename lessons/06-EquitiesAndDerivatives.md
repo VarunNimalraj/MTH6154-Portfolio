@@ -291,3 +291,5 @@ $$
 [Download my Week 6 Excel spreadsheet](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
 
 
+The given spreadsheet is designed for users to analyse the payoff and net gain/loss on a European call option under various stock prices at expiry. Users have the opportunity to alter the strike price (Strike), option premium (Premium), stock prices (Stock) and number of shares (Shares) located in cells C4-C8. The spreadsheet will also calculate the breakeven price and maximum possible loss. This allows users to determine how differences in stock prices may impact the profitability of call options along with potential risks to option holders.
+
