@@ -333,3 +333,7 @@ Thus, again, the expected accumulated value is £1,030.51.
 
 [Download my Week 5 Excel spreadsheet](../spreadsheets/05-StochasticInterestRates.xlsx)
 
+
+The spreadsheet will calculate for you the total amount that you expect from your investments after a certain time, taking into account the probabilities of the two possible scenarios. By changing values of initial money, number of years, interest rates and chance of getting the first of the two scenarios (the numbers are in cells C4–C8), you may see how much difference there is in the expected amount at the end compared to what would be estimated by using the probability-weighted average of the two interest rates.
+
+
