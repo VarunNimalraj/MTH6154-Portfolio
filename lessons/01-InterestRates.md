@@ -323,3 +323,6 @@ Consequently, using interest rates alone, Company C appears to offer the least e
 ## Spreadsheet
 
 [Download my Week 1 Excel spreadsheet](../spreadsheets/01-InterestRates.xlsx)
+
+The spreadsheet provides a comparison of the accumulation of investments through compounding annually, semi-annually, monthly and continuously. Users are able to enter the initial investment amount (cell B4), nominal interest rate (cell B5), length of investment (cell B6) and inflation rate (cell B7). In addition to displaying the total accumulation for each compounding frequency, users will also see the effective annual interest rate and the real annual interest rate for each compounding method.
+
