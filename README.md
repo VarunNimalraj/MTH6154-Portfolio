@@ -17,5 +17,6 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-I used copilot to learn how to format and display selected mathematical formulas on my GitHub portfolio page.
-I used copliot to understand why the LaTeX command `\operatorname{LogNormal}` was producing a rendering error on GitHub and to identify how to correct it.
+- I used copilot to learn how to format and display selected mathematical formulas on my GitHub portfolio page.
+- I used copliot to understand why the LaTeX command `\operatorname{LogNormal}` was producing a rendering error on GitHub and to identify how to correct it.
+- I used ChatGPT to learn how to use the `IF()` and `MAX()` functions in Excel and understand how these formulas could be applied to calculations in my Financial Mathematics spreadsheets.
